@@ -1,0 +1,64 @@
+.postcssrc.json
+  s_8958856fb58509::t_c34d2c3d1194be 1-4
+src/app/app.component.ts
+  s_8958856fb58509::t_45d38ad33c0346 33
+src/app/not-found/not-found.component.ts
+  s_8958856fb58509::t_45d38ad33c0346 11
+src/app/post/post-list/post-list.component.ts
+  s_8958856fb58509::t_45d38ad33c0346 62
+tailwind.config.js
+  s_8958856fb58509::t_541370f6ed229b 5
+README.md
+  s_8958856fb58509::t_a134f660ff755f 14
+  s_8958856fb58509::t_541370f6ed229b 30
+  s_8958856fb58509::t_c34d2c3d1194be 6
+  s_8958856fb58509::t_7ace09c0cab3d5 31-32
+  s_8958856fb58509::t_ba7201e27fa24d 33
+src/app/post/post-create/post-create.component.ts
+  s_8958856fb58509::t_45d38ad33c0346 37
+src/tailwind.css
+  s_8958856fb58509::t_5d950fc15844f4 2
+  s_8958856fb58509::t_c34d2c3d1194be 1,3,5-7
+.github/workflows/main.yml
+  s_8958856fb58509::t_a134f660ff755f 30
+src/app/post/post-list/post-list.component.html
+  s_8958856fb58509::t_541370f6ed229b 153
+src/app/post/post-edit/post-edit.component.ts
+  s_8958856fb58509::t_45d38ad33c0346 46
+angular.json
+  s_8958856fb58509::t_c34d2c3d1194be 55
+  s_8958856fb58509::t_541370f6ed229b 11,46,56
+.vscode/settings.json
+  s_8958856fb58509::t_541370f6ed229b 15,24
+src/app/post/post-detail/post-detail.component.ts
+  s_8958856fb58509::t_45d38ad33c0346 41
+.lintstagedrc.json
+  s_8958856fb58509::t_045fe7f89b323c 6
+.stylelintrc
+  s_8958856fb58509::t_541370f6ed229b 4,11-13
+package.json
+  s_8958856fb58509::t_541370f6ed229b 19
+  s_8958856fb58509::t_5fc20ff04bb6e8 55
+  s_8958856fb58509::t_a134f660ff755f 79,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0f894afa34372c416b799754f29c3a91634bde0d",
+  "prompts": {},
+  "humans": {
+    "h_aa1f579535d063": {
+      "author": "Celtian <dominik.hladik@seznam.cz>"
+    }
+  },
+  "sessions": {
+    "s_8958856fb58509": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23296-d6ec-7db2-b609-7e1068d52e4f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Celtian <dominik.hladik@seznam.cz>"
+    }
+  }
+}
