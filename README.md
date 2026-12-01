@@ -3,7 +3,7 @@
 ## 🗎 Description
 
 - Standards: HTML5, CSS3
-- Components: Angular 20, Angular Material, Tailwind CSS
+- Components: Angular 22, Angular Material, Tailwind CSS 4
 - Software: Visual Studio Code
 - See [Humans.txt](https://celtian.github.io/demo-angular-material-crud/humans.txt)
 - Api taken from [here](https://jsonplaceholder.typicode.com)
@@ -11,7 +11,7 @@
 
 ## 🛠️ Instalation
 
-Definitelly works with Node `v24.0.2` & Bun `1.3.14`
+Definitelly works with Node `v24.0.2` & Bun `1.4.5`
 
 ```
 bun install
@@ -26,6 +26,10 @@ _Consider to use `WSL` if you are developing on `Windows` to prevent unsupported
 ```
 bun run start
 ```
+
+Tailwind CSS 4 is processed by `@tailwindcss/postcss` from `src/tailwind.css`. Global styles live in `src/styles.css`; component layout uses Tailwind classes in templates and `host` metadata.
+
+`@ngx-translate/core` and `@ngx-translate/http-loader` stay on version 17 for compatibility with the localized router and `ngx-translate-version`.
 
 ## 📦 Build
 

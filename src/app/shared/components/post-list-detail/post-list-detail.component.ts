@@ -12,7 +12,6 @@ import { UserInfoComponent } from '../user-info/user-info.component';
   selector: 'app-post-list-detail',
   imports: [UserInfoComponent, TranslateModule],
   templateUrl: './post-list-detail.component.html',
-  styleUrl: './post-list-detail.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class PostListDetailComponent {

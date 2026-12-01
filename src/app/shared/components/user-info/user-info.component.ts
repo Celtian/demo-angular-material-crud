@@ -6,7 +6,6 @@ import { UserDto } from '../../dto/user.dto';
   selector: 'app-user-info',
   imports: [TranslateModule],
   templateUrl: './user-info.component.html',
-  styleUrl: './user-info.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class UserInfoComponent {

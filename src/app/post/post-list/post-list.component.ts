@@ -58,8 +58,8 @@ import { BreadcrumbsPortalService } from '../../shared/services/breadcrumbs-port
     PostDeleteDirective,
   ],
   templateUrl: './post-list.component.html',
-  styleUrl: './post-list.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { class: 'block container py-4 space-y-2' },
   animations: [
     trigger('detailExpand', [
       state('collapsed', style({ height: '0px', minHeight: '0' })),
